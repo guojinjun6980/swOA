@@ -1,0 +1,372 @@
+Job <5814077> has been submitted to queue <q_sw_expr>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 1
+M = 1024, N = 1024, K = 1024
+
+#block size = 1024#
+single round communication cycle is 5698438
+single round calculation cycle is 8081156
+The communication calculation ratio is 0.705151
+ecnu_summa calculation time is 3.84855 ms
+ecnu_summa time is 7.56239 ms
+The proportion of the calculation part to the total time is 0.508907
+
+#block size = 512#
+single round communication cycle is 3942764
+single round calculation cycle is 4791826
+communication calculation ratio is 0.82281
+ecnu_summa calculation time is 4.57342 ms
+ecnu_summa time is 9.38103 ms
+The proportion of the calculation part to the total time is 0.487518
+
+#block size = 256#
+single round communication cycle is 2477087
+single round calculation cycle is 3232822
+communication calculation ratio is 0.766231
+ecnu_summa calculation time is 6.1816 ms
+ecnu_summa time is 12.1738 ms
+The proportion of the calculation part to the total time is 0.507779
+
+#block size = 128#
+single round communication cycle is 1210917
+single round calculation cycle is 2468386
+communication calculation ratio is 0.49057
+ecnu_summa calculation time is 9.37437 ms
+ecnu_summa time is 15.361 ms
+The proportion of the calculation part to the total time is 0.610272
+
+#block size = 64#
+single round communication cycle is 707451
+single round calculation cycle is 2092038
+communication calculation ratio is 0.338164
+ecnu_summa calculation time is 15.871 ms
+ecnu_summa time is 22.1058 ms
+The proportion of the calculation part to the total time is 0.717958
+ cnt1:  1226848506
+ cnt2:  1226848579
+ clock:          73
+ time(s):   7.29999989E-02
+ cnt_rate:        1000
+ cnt_max:  2147483647
+Job 5814077 has been finished.
+----------------------------------------
+Executing: bsub -b -I -q q_sw_expr -share_size 7000 -host_stack 2048 -n 4 -cgsp 64 -exclu  ./manual_main
+Job <5814078> has been submitted to queue <q_sw_expr>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 4
+M = 1024, N = 1024, K = 1024
+
+#block size = 512#
+single round communication cycle is 1523944
+single round calculation cycle is 1252501
+communication calculation ratio is 1.21672
+ecnu_summa calculation time is 1.23725 ms
+ecnu_summa time is 4.12592 ms
+The proportion of the calculation part to the total time is 0.299872
+
+#block size = 256#
+single round communication cycle is 1532730
+single round calculation cycle is 865893
+communication calculation ratio is 1.77011
+ecnu_summa calculation time is 1.6674 ms
+ecnu_summa time is 5.62985 ms
+The proportion of the calculation part to the total time is 0.296171
+
+#block size = 128#
+single round communication cycle is 942404
+single round calculation cycle is 672830
+communication calculation ratio is 1.40066
+ecnu_summa calculation time is 2.59153 ms
+ecnu_summa time is 6.66108 ms
+The proportion of the calculation part to the total time is 0.389055
+
+#block size = 64#
+single round communication cycle is 581409
+single round calculation cycle is 594040
+communication calculation ratio is 0.978737
+ecnu_summa calculation time is 4.38355 ms
+ecnu_summa time is 9.4328 ms
+The proportion of the calculation part to the total time is 0.464714
+ cnt1:  1955245662
+ cnt2:  1955245689
+ clock:          27
+ time(s):   2.70000007E-02
+ cnt_rate:        1000
+ cnt_max:  2147483647
+Job 5814078 has been finished.
+----------------------------------------
+Executing: bsub -b -I -q q_sw_expr -share_size 7000 -host_stack 2048 -n 16 -cgsp 64 -exclu  ./manual_main
+Job <5814079> has been submitted to queue <q_sw_expr>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 16
+M = 1024, N = 1024, K = 1024
+
+#block size = 256#
+single round communication cycle is 674685
+single round calculation cycle is 410163
+communication calculation ratio is 1.64492
+ecnu_summa calculation time is 0.701016 ms
+ecnu_summa time is 3.5788 ms
+The proportion of the calculation part to the total time is 0.19588
+
+#block size = 128#
+single round communication cycle is 519336
+single round calculation cycle is 292494
+communication calculation ratio is 1.77554
+ecnu_summa calculation time is 1.05254 ms
+ecnu_summa time is 3.55994 ms
+The proportion of the calculation part to the total time is 0.295664
+
+#block size = 64#
+single round communication cycle is 417205
+single round calculation cycle is 252460
+communication calculation ratio is 1.65256
+ecnu_summa calculation time is 1.76425 ms
+ecnu_summa time is 4.58471 ms
+The proportion of the calculation part to the total time is 0.384811
+ cnt1:  1955265415
+ cnt2:  1955265427
+ clock:          12
+ time(s):   1.20000001E-02
+ cnt_rate:        1000
+ cnt_max:  2147483647
+Job 5814079 has been finished.
+----------------------------------------
+Executing: bsub -b -I -q q_sw_expr -share_size 7000 -host_stack 2048 -n 64 -cgsp 64 -exclu  ./manual_main
+Job <5814080> has been submitted to queue <q_sw_expr>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 64
+M = 1024, N = 1024, K = 1024
+
+#block size = 128#
+single round communication cycle is 360903
+single round calculation cycle is 204326
+communication calculation ratio is 1.76631
+ecnu_summa calculation time is 0.64609 ms
+ecnu_summa time is 3.60486 ms
+The proportion of the calculation part to the total time is 0.179227
+
+#block size = 64#
+single round communication cycle is 358289
+single round calculation cycle is 150830
+communication calculation ratio is 2.37545
+ecnu_summa calculation time is 1.05461 ms
+ecnu_summa time is 3.99363 ms
+The proportion of the calculation part to the total time is 0.264072
+ cnt1:  1955285776
+ cnt2:  1955285784
+ clock:           8
+ time(s):   8.00000038E-03
+ cnt_rate:        1000
+ cnt_max:  2147483647
+Job 5814080 has been finished.
+----------------------------------------
+Executing: bsub -b -I -q q_share -share_size 7000 -host_stack 2048 -n 256 -cgsp 64 -exclu  ./manual_main
+Job <5814081> has been submitted to queue <q_share>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 256
+M = 1024, N = 1024, K = 1024
+
+#block size = 64#
+single round communication cycle is 343712
+single round calculation cycle is 157434
+communication calculation ratio is 2.18321
+ecnu_summa calculation time is 0.899552 ms
+ecnu_summa time is 4.18701 ms
+The proportion of the calculation part to the total time is 0.214844
+ cnt1:    26806438
+ cnt2:    26806442
+ clock:           4
+ time(s):   4.00000019E-03
+ cnt_rate:        1000
+ cnt_max:  2147483647
+Job 5814081 has been finished.
+----------------------------------------
+
+
+
+
+
+Job <5814084> has been submitted to queue <q_sw_expr>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 1
+M = 16384, N = 16384, K = 16384
+
+#block size = 16384#
+Execetion caught while executing eval function. Message: std::bad_alloc
+Job 5814084 has been finished.
+----------------------------------------
+Executing: bsub -b -I -q q_sw_expr -share_size 7000 -host_stack 2048 -n 4 -cgsp 64 -exclu  ./manual_main
+Job <5814085> has been submitted to queue <q_sw_expr>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 4
+M = 16384, N = 16384, K = 16384
+
+#block size = 8192#
+single round communication cycle is 458286527
+single round calculation cycle is 3466207726
+communication calculation ratio is 0.132216
+ecnu_summa calculation time is 3301.67 ms
+ecnu_summa time is 3720.52 ms
+The proportion of the calculation part to the total time is 0.887422
+
+#block size = 4096#
+single round communication cycle is 205164704
+single round calculation cycle is 1785382433
+communication calculation ratio is 0.114914
+ecnu_summa calculation time is 3370.31 ms
+ecnu_summa time is 3743.11 ms
+The proportion of the calculation part to the total time is 0.900405
+
+#block size = 2048#
+single round communication cycle is 106778803
+single round calculation cycle is 947618671
+communication calculation ratio is 0.112681
+ecnu_summa calculation time is 3577.58 ms
+ecnu_summa time is 3995.44 ms
+The proportion of the calculation part to the total time is 0.895416
+
+#block size = 1024#
+single round communication cycle is 58932411
+single round calculation cycle is 526422153
+communication calculation ratio is 0.111949
+ecnu_summa calculation time is 3982.86 ms
+ecnu_summa time is 4448.61 ms
+The proportion of the calculation part to the total time is 0.895303
+
+#block size = 512#
+single round communication cycle is 34568038
+single round calculation cycle is 317362126
+communication calculation ratio is 0.108923
+ecnu_summa calculation time is 4807 ms
+ecnu_summa time is 5362.67 ms
+The proportion of the calculation part to the total time is 0.896382
+ cnt1:  1227338970
+ cnt2:  1227360491
+ clock:       21521
+ time(s):   21.5209999    
+ cnt_rate:        1000
+ cnt_max:  2147483647
+Job 5814085 has been finished.
+----------------------------------------
+Executing: bsub -b -I -q q_sw_expr -share_size 7000 -host_stack 2048 -n 16 -cgsp 64 -exclu  ./manual_main
+Job <5814087> has been submitted to queue <q_sw_expr>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 16
+M = 16384, N = 16384, K = 16384
+
+#block size = 4096#
+single round communication cycle is 139653171
+single round calculation cycle is 443085813
+communication calculation ratio is 0.315183
+ecnu_summa calculation time is 836.844 ms
+ecnu_summa time is 1037.67 ms
+The proportion of the calculation part to the total time is 0.80646
+
+#block size = 2048#
+single round communication cycle is 75523585
+single round calculation cycle is 234889032
+communication calculation ratio is 0.321529
+ecnu_summa calculation time is 883.022 ms
+ecnu_summa time is 1075.8 ms
+The proportion of the calculation part to the total time is 0.820806
+
+#block size = 1024#
+single round communication cycle is 40615867
+single round calculation cycle is 130466309
+communication calculation ratio is 0.311313
+ecnu_summa calculation time is 983.112 ms
+ecnu_summa time is 1213.01 ms
+The proportion of the calculation part to the total time is 0.810471
+
+#block size = 512#
+single round communication cycle is 23070594
+single round calculation cycle is 78386661
+communication calculation ratio is 0.294318
+ecnu_summa calculation time is 1184.47 ms
+ecnu_summa time is 1465.36 ms
+The proportion of the calculation part to the total time is 0.80831
+ cnt1:  1227387499
+ cnt2:  1227392342
+ clock:        4843
+ time(s):   4.84299994    
+ cnt_rate:        1000
+ cnt_max:  2147483647
+Job 5814087 has been finished.
+----------------------------------------
+Executing: bsub -b -I -q q_sw_expr -share_size 7000 -host_stack 2048 -n 64 -cgsp 64 -exclu  ./manual_main
+Job <5814088> has been submitted to queue <q_sw_expr>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 64
+M = 16384, N = 16384, K = 16384
+
+#block size = 2048#
+single round communication cycle is 50276639
+single round calculation cycle is 58439042
+communication calculation ratio is 0.860326
+ecnu_summa calculation time is 220.038 ms
+ecnu_summa time is 323.483 ms
+The proportion of the calculation part to the total time is 0.680214
+
+#block size = 1024#
+single round communication cycle is 28035480
+single round calculation cycle is 32363353
+communication calculation ratio is 0.866272
+ecnu_summa calculation time is 243.573 ms
+ecnu_summa time is 345.507 ms
+The proportion of the calculation part to the total time is 0.704974
+
+#block size = 512#
+single round communication cycle is 15235786
+single round calculation cycle is 19371526
+communication calculation ratio is 0.786504
+ecnu_summa calculation time is 295.895 ms
+ecnu_summa time is 427.661 ms
+The proportion of the calculation part to the total time is 0.69189
+ cnt1:  1955787492
+ cnt2:  1955788600
+ clock:        1108
+ time(s):   1.10800004    
+ cnt_rate:        1000
+ cnt_max:  2147483647
+Job 5814088 has been finished.
+----------------------------------------
+Executing: bsub -b -I -q q_share -share_size 7000 -host_stack 2048 -n 256 -cgsp 64 -exclu  ./manual_main
+Job <5814089> has been submitted to queue <q_share>
+waiting for dispatch ...
+dispatching ...
+Number of processes = 256
+M = 16384, N = 16384, K = 16384
+
+#block size = 1024#
+single round communication cycle is 16445140
+single round calculation cycle is 8097597
+communication calculation ratio is 2.03087
+ecnu_summa calculation time is 61.6179 ms
+ecnu_summa time is 120.139 ms
+The proportion of the calculation part to the total time is 0.51289
+
+#block size = 512#
+single round communication cycle is 9559274
+single round calculation cycle is 4811046
+communication calculation ratio is 1.98694
+ecnu_summa calculation time is 74.6637 ms
+ecnu_summa time is 151.176 ms
+The proportion of the calculation part to the total time is 0.493886
+ cnt1:    27305137
+ cnt2:    27305410
+ clock:         273
+ time(s):  0.273000002    
+ cnt_rate:        1000
+ cnt_max:  2147483647
+Job 5814089 has been finished.
+----------------------------------------

@@ -1,0 +1,72 @@
+subroutine bcond4(ff,f,fb,fbe,fbw,fbn,fbs)
+  use openarray
+  use config
+  !  use namelist_constant
+  use variables
+  implicit none
+  integer::ierr
+  type(array):: tmptb,tmpu,tmpv,tmp1,tmp2,ewflag,snflag
+  type(array), intent(inout):: ff,f,fb,fbe,fbw,fbn,fbs
+  real*8::eflag, wflag, sflag, nflag
+call tic("bcond4_1")
+  tmptb = mat_zeros  
+call toc("bcond4_1")
+call tic("bcond4_2")
+  
+   tmpu=u; tmpv=v
+       tmp1 = f-dti*((0.5d0*(u-abs(u)))* &
+          (tmptb - f)/AXB(dx) + &
+          (0.5d0*(u + abs(u)))* DXB(f))
+    
+call toc("bcond4_2")
+call tic("bcond4_3")
+call g_flag(4)
+      tmp2 = tmp1+0.5d0*dti*(tmpu + abs(tmpu))/tmpu *&
+          AZF(w)/dt*DZF(AZB(f))*dz/AZB(dzz)
+     
+call g_flag(0)
+call toc("bcond4_3")
+call tic("bcond4_4")
+     tmp1 = f -dti*((.5d0*(tmpu + abs(tmpu)))* &
+          (f - tmptb)/AXF(dx)+ &
+          (.5d0*(tmpu - abs(tmpu)))* DXF(f)*dx/(AXF(dx)))
+     
+call toc("bcond4_4")
+call tic("bcond4_5")
+    
+     tmp2 =tmp1+0.5d0*dti *(u - abs(u))/u * &
+          AZF(w)/ dt* DZF(AZB(f))*dz/AZB(dzz)
+     
+call toc("bcond4_5")
+call tic("bcond4_6")
+     tmp1 = f - dti*((0.5d0*(v-abs(v)))* &
+          (tmptb - f)/AYB(dy) + &
+          (0.5d0*(v+abs(v)))*DYB(f))
+     
+call toc("bcond4_6")
+call tic("bcond4_7")
+     
+     
+     tmp2 = tmp1 + 0.5d0*dti*(tmpv + abs(tmpv))/tmpv * &
+          AZF(w)/dt *DZF(AZB(f))*dz/AZB(dzz)
+     
+call toc("bcond4_7")
+call tic("bcond4_8")
+     tmp1 = f-dti*((0.5d0*(tmpv + abs(tmpv))) * &
+          (f - tmptb)/AYF(dy)+ &
+          (0.5d0 * (tmpv - abs(tmpv)))*DYF(f))
+call toc("bcond4_8")
+call tic("bcond4_9")
+     
+     
+     
+     tmp2 = tmp1+0.5d0*dti*(v - abs(v))/v * &
+          AZF(w) / dt* DZF(AZB(f))*dz/AZB(dzz)
+     
+call toc("bcond4_9")
+call tic("bcond4_10")
+    
+  ff = ff * fsm
+
+call toc("bcond4_10")
+end subroutine bcond4

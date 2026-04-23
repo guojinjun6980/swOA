@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0efa4bdc-2bc6-45a9-8233-6bbd2e322bef" name="Changes" comment="`Add`:preprocessing.py">
+      <change beforePath="$PROJECT_DIR$/timer/result/16/100.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/1000.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/1100.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/1200.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/1300.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/1400.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/1500.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/1600.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/200.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/300.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/400.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/500.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/600.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/700.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/800.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/16/900.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/100.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/1000.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/1100.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/1200.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/1300.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/1400.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/1500.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/1600.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/200.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/256.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/300.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/400.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/500.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/512.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/600.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/700.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/800.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/32/900.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/56/400.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/56/500.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/56/600.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/56/700.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/56/800.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/56/900.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/100.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1000.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1100.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1120.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1200.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1280.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1300.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1400.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1440.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1500.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/160.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/1600.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/200.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/256.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/300.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/320.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/400.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/480.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/500.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/512.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/600.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/640.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/700.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/800.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/900.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timer/result/64/960.csv" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2t712mFK7uaGIXwKxK9HFbR2775" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "test/v2.6",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RdControllerToolWindowsLayoutState" isNewUi="true">
+    <layout>
+      <window_info id="Space Code Reviews" show_stripe_button="false" />
+      <window_info id="Bookmarks" show_stripe_button="false" side_tool="true" />
+      <window_info id="Merge Requests" show_stripe_button="false" />
+      <window_info id="Commit_Guest" show_stripe_button="false" />
+      <window_info id="Pull Requests" show_stripe_button="false" />
+      <window_info id="Learn" show_stripe_button="false" />
+      <window_info id="DFA" show_stripe_button="false" />
+      <window_info content_ui="combo" id="Project" order="0" weight="0.19164716" />
+      <window_info id="Commit" order="1" weight="0.19164716" />
+      <window_info id="Welcome to GitHub Copilot" order="2" show_stripe_button="false" />
+      <window_info id="Structure" order="3" side_tool="true" weight="0.25" />
+      <window_info anchor="bottom" id="Database Changes" show_stripe_button="false" />
+      <window_info anchor="bottom" id="TypeScript" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Python Packages" show_stripe_button="false" />
+      <window_info anchor="bottom" id="TODO" show_stripe_button="false" />
+      <window_info anchor="bottom" id="File Transfer" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Vcpkg" show_stripe_button="false" />
+      <window_info anchor="bottom" id="clangd" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Problems" order="1" />
+      <window_info anchor="bottom" id="Problems View" order="2" />
+      <window_info active="true" anchor="bottom" id="Terminal" order="3" visible="true" weight="0.57132244" />
+      <window_info anchor="bottom" id="Services" order="4" />
+      <window_info anchor="bottom" id="CMake" order="5" weight="0.1" />
+      <window_info anchor="right" id="make" show_stripe_button="false" side_tool="true" />
+      <window_info anchor="right" content_ui="combo" id="Notifications" order="0" weight="0.25" />
+      <window_info anchor="right" id="AIAssistant" order="1" weight="0.25" />
+      <window_info anchor="right" id="Database" order="2" weight="0.25" />
+      <window_info anchor="right" id="Gradle" order="3" weight="0.25" />
+      <window_info anchor="right" id="Maven" order="4" weight="0.25" />
+      <window_info anchor="right" id="github.copilotToolWindow" order="5" show_stripe_button="false" />
+      <window_info anchor="right" id="GitHub Copilot Chat" order="6" show_stripe_button="false" />
+    </layout>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0efa4bdc-2bc6-45a9-8233-6bbd2e322bef" name="Changes" comment="" />
+      <created>1739688097309</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1739688097309</updated>
+      <workItem from="1739688099796" duration="587000" />
+      <workItem from="1739699191298" duration="1872000" />
+      <workItem from="1739708021569" duration="1095000" />
+    </task>
+    <task id="LOCAL-00001" summary="`Add`:preprocessing.py">
+      <option name="closed" value="true" />
+      <created>1739710181460</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1739710181460</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="`Add`:preprocessing.py" />
+    <option name="LAST_COMMIT_MESSAGE" value="`Add`:preprocessing.py" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

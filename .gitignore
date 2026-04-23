@@ -1,0 +1,56 @@
+# Build artifacts
+*.o
+*.obj
+*.lo
+*.slo
+*.a
+*.la
+*.lai
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+*.mod
+*.smod
+*.pch
+*.gch
+*.pyc
+
+# Python cache
+__pycache__/
+
+# Logs and runtime outputs
+*.log
+*.err
+*.nfs*
+l
+
+# Generated binaries and local environments
+GOMO.slave/bin/GOMO
+GOMO.slave/bin/pom2k
+GOMO.slave/bin/my_logs/
+GOMO.slave/swfno/core
+GOMO.slave/swfno/model/
+GOMO.slave/swfno/__pycache__/
+
+# Generated data and temporary outputs
+GOMO.slave/sampling/timer/out/
+GOMO.slave/sampling/timer/result/
+GOMO.slave/trainX.csv
+GOMO.slave/trainY.csv
+GOMO.slave/Toriginal.csv
+
+# Build outputs under OpenArray
+build.slave/manual_main
+build.slave/libopenarray.a
+build.slave/libswblas.a
+build.slave/libswfft.a
+build.slave/libswlapack.a
+build.slave/libswscalapack.a
+build.slave/libswsparse.a
+build.slave/libxMath.a
+build.slave/libxMathRef.a
+build.slave/fusion-kernels/*.o
+build.slave/fusion-kernels/a.out

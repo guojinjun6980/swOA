@@ -1,0 +1,224 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.8	//
+A	common.h	5;"	d
+AAM	common.h	137;"	d
+ART_2D	common.h	119;"	d
+ART_3D	common.h	109;"	d
+ARU_2D	common.h	120;"	d
+ARU_3D	common.h	110;"	d
+ARV_2D	common.h	121;"	d
+ARV_3D	common.h	111;"	d
+AVE_UT	common.h	84;"	d
+AVE_VT	common.h	85;"	d
+AXF_U	common.h	128;"	d
+AYF_V	common.h	127;"	d
+C	common.h	7;"	d
+COR_2D	common.h	118;"	d
+COR_3D	common.h	108;"	d
+CURV	common.h	133;"	d
+CURV_X	common.h	130;"	d
+CURV_Y	common.h	131;"	d
+DEL_W	common.h	91;"	d
+DHF_3D	common.h	12;"	d
+DH_2D	common.h	47;"	d
+DH_3D	common.h	46;"	d
+DTEF	common.h	37;"	d
+DT_2D	common.h	67;"	d
+DT_3D	common.h	66;"	d
+DUM_2D	common.h	122;"	d
+DUM_3D	common.h	112;"	d
+DVM_2D	common.h	123;"	d
+DVM_3D	common.h	113;"	d
+DXB_AXF_DY	common.h	134;"	d
+DX_2D	common.h	116;"	d
+DX_3D	common.h	106;"	d
+DYB_AYF_DX	common.h	135;"	d
+DY_2D	common.h	117;"	d
+DY_3D	common.h	107;"	d
+DZ	common.h	41;"	d
+D_2D	common.h	64;"	d
+D_3D	common.h	63;"	d
+EE	common.h	3;"	d
+EGB_2D	common.h	61;"	d
+EGB_3D	common.h	60;"	d
+EGF_2D	common.h	58;"	d
+EGF_3D	common.h	57;"	d
+ETB_2D	common.h	73;"	d
+ETB_3D	common.h	72;"	d
+ETF_2D	common.h	70;"	d
+ETF_3D	common.h	69;"	d
+E_ATMOS_2D	common.h	76;"	d
+E_ATMOS_3D	common.h	75;"	d
+FF	common.h	22;"	d
+FLUC_U	common.h	87;"	d
+FLUC_V	common.h	88;"	d
+FRAD	common.h	28;"	d
+FSM_2D	common.h	125;"	d
+FSM_3D	common.h	92;"	d
+FSURF_2D	common.h	50;"	d
+GG	common.h	1;"	d
+H_2D	common.h	124;"	d
+H_3D	common.h	114;"	d
+KH	common.h	10;"	d
+KN	common.h	39;"	d
+L	common.h	33;"	d
+L0	common.h	36;"	d
+LoadConfig	config.F90	/^  subroutine LoadConfig(/;"	s	module:config
+Q2F	common.h	29;"	d
+Q2LF	common.h	31;"	d
+RAD	common.h	26;"	d
+SUM_UDZ1	common.h	81;"	d
+SUM_VDZ1	common.h	82;"	d
+TB	common.h	25;"	d
+TF	common.h	21;"	d
+TPS_2D	common.h	48;"	d
+U	common.h	78;"	d
+UB	common.h	19;"	d
+UF	common.h	17;"	d
+UTAU2	common.h	49;"	d
+V	common.h	79;"	d
+VB	common.h	16;"	d
+VF	common.h	14;"	d
+VFLUX	common.h	94;"	d
+W	common.h	90;"	d
+WFSURF_2D	common.h	51;"	d
+WUBOT_2D	common.h	54;"	d
+WUSURF_2D	common.h	52;"	d
+WVBOT_2D	common.h	55;"	d
+WVSURF_2D	common.h	53;"	d
+aam_init	config.F90	/^  real(kind=8) :: smoth, aam_init,/;"	v	module:config
+adjust_ufvf	adjust_ufvf.F90	/^subroutine adjust_ufvf(/;"	s
+adjust_uv	adjust_uv.F90	/^subroutine adjust_uv(/;"	s
+advave	advave.F90	/^subroutine advave(/;"	s
+advct	advct.F90	/^subroutine advct(/;"	s
+advt2	advt2.F90	/^subroutine advt2(/;"	s
+alpha	config.F90	/^  real(kind=8) :: alpha,/;"	v	module:config
+atot	gomo.F90	/^  real(kind=8) :: vtot, atot,/;"	v	program:gomo
+baropg	baropg.F90	/^subroutine baropg(/;"	s
+baropg_mcc	baropg.F90	/^subroutine baropg_mcc(/;"	s
+bc_flag	config.F90	/^  logical :: fclim_flag, water_flag, wind_flag, heat_flag, bc_flag$/;"	v	module:config
+bcond1	bcond1.F90	/^subroutine bcond1(/;"	s
+bcond2_ua	bcond2_ua.F90	/^subroutine bcond2_ua(/;"	s
+bcond2_va	bcond2_va.F90	/^subroutine bcond2_va(/;"	s
+bcond3_u	bcond3_u.F90	/^subroutine bcond3_u(/;"	s
+bcond3_v	bcond3_v.F90	/^subroutine bcond3_v(/;"	s
+bcond4	1.F90	/^subroutine bcond4(/;"	s
+bcond4	bcond4.F90	/^subroutine bcond4(/;"	s
+bcond6	bcond6.F90	/^subroutine bcond6(/;"	s
+bottom_friction	bottom_friction.F90	/^subroutine bottom_friction(/;"	s
+cbcmax	config.F90	/^  real(kind=8) :: z0b, cbcmin, cbcmax,/;"	v	module:config
+cbcmin	config.F90	/^  real(kind=8) :: z0b, cbcmin,/;"	v	module:config
+check_all	variables.F90	/^    subroutine check_all(/;"	s
+config	config.F90	/^module config$/;"	m
+constants	constants.F90	/^module constants$/;"	m
+days	config.F90	/^  real(kind=8) :: days,/;"	v	module:config
+dens	dens.F90	/^subroutine dens(/;"	s
+dte	config.F90	/^  real(kind=8) :: dte,/;"	v	module:config
+eaver	gomo.F90	/^  real(kind=8) :: vtot, atot, taver, saver, eaver,/;"	v	program:gomo
+external_el	external_el.F90	/^subroutine external_el(/;"	s
+external_ua	external_ua.F90	/^subroutine external_ua(/;"	s
+external_update	external_update.F90	/^subroutine external_update(/;"	s
+external_va	external_va.F90	/^subroutine external_va(/;"	s
+fclim_flag	config.F90	/^  logical :: fclim_flag,/;"	v	module:config
+get_time	get_time.F90	/^subroutine get_time(/;"	s
+gomo	gomo.F90	/^program gomo$/;"	p
+grav	config.F90	/^  real(kind=8) :: days, small, pi, rhoref, grav,/;"	v	module:config
+heat_flag	config.F90	/^  logical :: fclim_flag, water_flag, wind_flag, heat_flag,/;"	v	module:config
+hmax	config.F90	/^  real(kind=8) :: z0b, cbcmin, cbcmax, horcon, umol, hmax$/;"	v	module:config
+horcon	config.F90	/^  real(kind=8) :: z0b, cbcmin, cbcmax, horcon,/;"	v	module:config
+i	gomo.F90	/^  in/;"	v	program:gomo
+ierr	gomo.F90	/^  integer :: ierr$/;"	v	program:gomo
+iexit	gomo.F90	/^  integer :: i, iexit,/;"	v	program:gomo
+iext	gomo.F90	/^  integer :: i, iexit, iext,/;"	v	program:gomo
+iint	gomo.F90	/^  integer :: i, iexit, iext, iint,/;"	v	program:gomo
+im	config.F90	/^  integer :: im,/;"	v	module:config
+imax	gomo.F90	/^  integer :: i, iexit, iext, iint, imax,/;"	v	program:gomo
+imm1	config.F90	/^  integer :: kbm1, kbm2, imm1,/;"	v	module:config
+imm2	config.F90	/^  integer :: kbm1, kbm2, imm1, jmm1, imm2,/;"	v	module:config
+in_path	config.F90	/^  character(len=60) :: in_path$/;"	v	module:config
+init_fields	init_fields.F90	/^subroutine init_fields(/;"	s
+init_variables	variables.F90	/^  subroutine init_variables(/;"	s
+internal_q	internal_q.F90	/^subroutine internal_q(/;"	s
+internal_t	internal_t.F90	/^subroutine internal_t(/;"	s
+internal_u	internal_u.F90	/^subroutine internal_u(/;"	s
+internal_update	internal_update.F90	/^subroutine internal_update(/;"	s
+internal_v	internal_v.F90	/^subroutine internal_v(/;"	s
+internal_w	internal_w.F90	/^subroutine internal_w(/;"	s
+iproblem	config.F90	/^  integer :: iproblem$/;"	v	module:config
+iskp	config.F90	/^  integer :: iskp,/;"	v	module:config
+ispadv	config.F90	/^  integer :: ntp, nbct, nbcs, ispadv$/;"	v	module:config
+isplit	config.F90	/^  real(kind=8) :: dte, isplit,/;"	v	module:config
+jm	config.F90	/^  integer :: im, jm,/;"	v	module:config
+jmax	gomo.F90	/^  integer :: i, iexit, iext, iint, imax, jmax,/;"	v	program:gomo
+jmm1	config.F90	/^  integer :: kbm1, kbm2, imm1, jmm1,/;"	v	module:config
+jmm2	config.F90	/^  integer :: kbm1, kbm2, imm1, jmm1, imm2, jmm2$/;"	v	module:config
+jskp	config.F90	/^  integer :: iskp, jskp$/;"	v	module:config
+k	gomo.F90	/^  integer :: i, iexit, iext, iint, imax, jmax,k$/;"	v	program:gomo
+kappa	config.F90	/^  real(kind=8) :: days, small, pi, rhoref, grav, kappa$/;"	v	module:config
+kb	config.F90	/^  integer :: im, jm, kb,/;"	v	module:config
+kbm1	config.F90	/^  integer :: kbm1,/;"	v	module:config
+kbm2	config.F90	/^  integer :: kbm1, kbm2,/;"	v	module:config
+kl1	config.F90	/^  integer :: im, jm, kb, kl1,/;"	v	module:config
+kl2	config.F90	/^  integer :: im, jm, kb, kl1, kl2$/;"	v	module:config
+lateral_bc	lateral_bc.F90	/^subroutine lateral_bc(/;"	s
+lateral_viscosity	lateral_viscosity.F90	/^subroutine lateral_viscosity(/;"	s
+lramp	config.F90	/^  logical :: lramp$/;"	v	module:config
+max_step	gomo.F90	/^  integer :: max_step$/;"	v	program:gomo
+mode	config.F90	/^  integer :: mode,/;"	v	module:config
+mode_interaction	mode_interaction.F90	/^subroutine mode_interaction(/;"	s
+myrank	gomo.F90	/^  integer :: myrank,/;"	v	program:gomo
+nadv	config.F90	/^  integer :: mode, nadv,/;"	v	module:config
+namelen	gomo.F90	/^  integer namelen$/;"	v	program:gomo
+nbcs	config.F90	/^  integer :: ntp, nbct, nbcs,/;"	v	module:config
+nbct	config.F90	/^  integer :: ntp, nbct,/;"	v	module:config
+netcdf_file	config.F90	/^  character(len=60) :: source,title, netcdf_file,/;"	v	module:config
+nitera	config.F90	/^  integer :: mode, nadv, nitera,/;"	v	module:config
+npg	config.F90	/^  integer :: npg$/;"	v	module:config
+nread	config.F90	/^  integer :: mode, nadv, nitera, nread$/;"	v	module:config
+nsbdy	config.F90	/^  integer :: nsbdy$/;"	v	module:config
+ntp	config.F90	/^  integer :: ntp,/;"	v	module:config
+numprocs	gomo.F90	/^  integer :: myrank, numprocs$/;"	v	program:gomo
+pi	config.F90	/^  real(kind=8) :: days, small, pi,/;"	v	module:config
+print_section	print_section.F90	/^subroutine print_section(/;"	s
+problem	config.F90	/^  character(len=60) :: problem$/;"	v	module:config
+processor_name	gomo.F90	/^  character * (MPI_MAX_PROCESSOR_NAME) processor_name$/;"	v	program:gomo
+prtd1	config.F90	/^  real(kind=8) :: prtd1,/;"	v	module:config
+prtd2	config.F90	/^  real(kind=8) :: prtd1, prtd2,/;"	v	module:config
+ramp	config.F90	/^  real(kind=8) :: smoth, aam_init, ramp,/;"	v	module:config
+read_init	read_init.F90	/^subroutine read_init(/;"	s
+read_var	read_var.F90	/^subroutine read_var(/;"	s
+read_var	read_wind.F90	/^subroutine read_var(/;"	s
+rhoref	config.F90	/^  real(kind=8) :: days, small, pi, rhoref,/;"	v	module:config
+satm	config.F90	/^  real(kind=8) :: alpha, tbias, sbias, tatm, satm$/;"	v	module:config
+saver	gomo.F90	/^  real(kind=8) :: vtot, atot, taver, saver,/;"	v	program:gomo
+sbias	config.F90	/^  real(kind=8) :: alpha, tbias, sbias,/;"	v	module:config
+setting	config.F90	/^  namelist \/setting\//;"	n	module:config
+slmax	config.F90	/^  real(kind=8) :: tprni, slmax$/;"	v	module:config
+small	config.F90	/^  real(kind=8) :: days, small,/;"	v	module:config
+smol_adif	smol_adif.F90	/^subroutine smol_adif(/;"	s
+smoth	config.F90	/^  real(kind=8) :: smoth,/;"	v	module:config
+smoth_update	smoth_update.F90	/^subroutine smoth_update(/;"	s
+smoth_update1	smoth_update.F90	/^subroutine smoth_update1(/;"	s
+source	config.F90	/^  character(len=60) :: source,/;"	v	module:config
+surface_forcing	surface_forcing.F90	/^subroutine surface_forcing(/;"	s
+sw	config.F90	/^  real(kind=8) :: dte, isplit, sw$/;"	v	module:config
+swtch	config.F90	/^  real(kind=8) :: prtd1, prtd2, swtch$/;"	v	module:config
+tatm	config.F90	/^  real(kind=8) :: alpha, tbias, sbias, tatm,/;"	v	module:config
+taver	gomo.F90	/^  real(kind=8) :: vtot, atot, taver,/;"	v	program:gomo
+tbias	config.F90	/^  real(kind=8) :: alpha, tbias,/;"	v	module:config
+time_start	config.F90	/^  character(len=60) :: source,title, netcdf_file, time_start$/;"	v	module:config
+title	config.F90	/^  character(len=60) :: source,title,/;"	v	module:config
+tprni	config.F90	/^  real(kind=8) :: tprni,/;"	v	module:config
+tsalt	gomo.F90	/^  real(kind=8) :: vtot, atot, taver, saver, eaver, tsalt$/;"	v	program:gomo
+umol	config.F90	/^  real(kind=8) :: z0b, cbcmin, cbcmax, horcon, umol,/;"	v	module:config
+update_initial	update_initial.F90	/^subroutine update_initial(/;"	s
+vamax	gomo.F90	/^  real(kind=8) :: vamax$/;"	v	program:gomo
+vmaxl	config.F90	/^  real(kind=8) :: smoth, aam_init, ramp, vmaxl$/;"	v	module:config
+vtot	gomo.F90	/^  real(kind=8) :: vtot,/;"	v	program:gomo
+water_flag	config.F90	/^  logical :: fclim_flag, water_flag,/;"	v	module:config
+wind_flag	config.F90	/^  logical :: fclim_flag, water_flag, wind_flag,/;"	v	module:config
+z0b	config.F90	/^  real(kind=8) :: z0b,/;"	v	module:config

@@ -1,0 +1,2 @@
+swgcc -msimd -mhost -lm -fpermissive -faddress_align=64 -I. -c kernel_sw_host.cpp -o kernel_sw_host.o
+swgcc -msimd -mslave -lcxl_9cg -lm_slave -faddress_align=64 -c kernel_sw_slave.c -o kernel_sw_slave.o
